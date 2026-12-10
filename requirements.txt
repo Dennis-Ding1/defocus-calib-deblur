@@ -1,0 +1,10 @@
+# Python 3.10+ (tested with 3.11). Tested versions are listed in the README.
+numpy>=2.0
+scipy>=1.13
+matplotlib>=3.8
+scikit-image>=0.24       # also provides the test images of E4 (synthetic)
+opencv-python>=4.9       # image resampling for registration
+rawpy>=0.21              # DNG decoding (pipeline steps 01, 04 and the overview figure)
+torch>=2.3               # deconvolution and depth from defocus; CUDA optional, see README
+requests>=2.31           # download_data.py
+gdown>=5.2               # list_drive.py, only needed to rebuild data/manifest.json

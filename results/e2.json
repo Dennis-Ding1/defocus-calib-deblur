@@ -1,0 +1,195 @@
+{
+ "profile_rms_percent": {
+  "centre": {
+   "gaussian_all": {
+    "median": 0.44160225034123485,
+    "mean": 0.5028610507122517,
+    "max": 1.0500679757124844
+   },
+   "softdisk_all": {
+    "median": 0.16676645106182342,
+    "mean": 0.16950566032636902,
+    "max": 0.35204649212773736
+   },
+   "nonparametric_all": {
+    "median": 0.1062577502142467,
+    "mean": 0.10678357854948435,
+    "max": 0.31285153231993296
+   },
+   "gaussian_defocused": {
+    "median": 0.5974659308638117,
+    "mean": 0.5946652118638842,
+    "max": 1.0500679757124844
+   },
+   "softdisk_defocused": {
+    "median": 0.1602308282094163,
+    "mean": 0.15177238597890516,
+    "max": 0.2051636752015299
+   },
+   "ratio_gaussian_over_softdisk_defocused": 4.363723493540024,
+   "softdisk_better_fraction_defocused": 0.9746835443037974
+  },
+  "mid": {
+   "gaussian_all": {
+    "median": 0.34314930557596773,
+    "mean": 0.5185267395323315,
+    "max": 1.104664698168516
+   },
+   "softdisk_all": {
+    "median": 0.27726626535774973,
+    "mean": 0.25136405073759654,
+    "max": 0.34314929458218724
+   },
+   "nonparametric_all": {
+    "median": 0.12340290324435442,
+    "mean": 0.12033887184606042,
+    "max": 0.23187451946231802
+   },
+   "gaussian_defocused": {
+    "median": 0.5808881503353273,
+    "mean": 0.5904198062154893,
+    "max": 1.104664698168516
+   },
+   "softdisk_defocused": {
+    "median": 0.26739100256415244,
+    "mean": 0.2353301563098061,
+    "max": 0.31167010499801595
+   },
+   "ratio_gaussian_over_softdisk_defocused": 2.440709159198648,
+   "softdisk_better_fraction_defocused": 0.9113924050632911
+  },
+  "edge": {
+   "gaussian_all": {
+    "median": 0.4167870753458169,
+    "mean": 0.5567091658237926,
+    "max": 1.273391073569619
+   },
+   "softdisk_all": {
+    "median": 0.3107191953207743,
+    "mean": 0.2925846099196177,
+    "max": 0.48214997118171743
+   },
+   "nonparametric_all": {
+    "median": 0.10824770893803876,
+    "mean": 0.1090170859573236,
+    "max": 0.21312846427915902
+   },
+   "gaussian_defocused": {
+    "median": 0.6165020982619234,
+    "mean": 0.627997432968582,
+    "max": 1.273391073569619
+   },
+   "softdisk_defocused": {
+    "median": 0.29550291953095137,
+    "mean": 0.2769458069808826,
+    "max": 0.4270845780244358
+   },
+   "ratio_gaussian_over_softdisk_defocused": 2.200222991893998,
+   "softdisk_better_fraction_defocused": 0.7848101265822784
+  }
+ },
+ "psf_rel_l2": {
+  "centre": {
+   "gaussian_defocused": {
+    "median": 0.2443654852153579,
+    "mean": 0.22015870328385018,
+    "max": 0.3009057962528009
+   },
+   "softdisk_defocused": {
+    "median": 0.05903478488150445,
+    "mean": 0.055853655402896114,
+    "max": 0.07760032126398188
+   }
+  },
+  "mid": {
+   "gaussian_defocused": {
+    "median": 0.2709629900484306,
+    "mean": 0.22320090720965893,
+    "max": 0.3457791384844969
+   },
+   "softdisk_defocused": {
+    "median": 0.1293237730097681,
+    "mean": 0.10759068556593487,
+    "max": 0.16828218403308992
+   }
+  },
+  "edge": {
+   "gaussian_defocused": {
+    "median": 0.29314069840252166,
+    "mean": 0.24029131939847642,
+    "max": 0.40173103149873857
+   },
+   "softdisk_defocused": {
+    "median": 0.13866616802853488,
+    "mean": 0.12982687259262332,
+    "max": 0.2156418171166772
+   }
+  }
+ },
+ "soft_edge_lens_only": {
+  "focused_nearer_than_object": {
+   "s_at_r0_px": 0.985139810519578,
+   "ds_dr": 0.08499896305530387,
+   "s_over_r_median": 0.17820982411757394
+  },
+  "focused_farther_than_object": {
+   "s_at_r0_px": 0.8655076780192729,
+   "ds_dr": 0.030262761354823992,
+   "s_over_r_median": 0.16411265625504118
+  }
+ },
+ "field": {
+  "zone_field_radius": [
+   0.19813453526579955,
+   0.4532217822933338,
+   0.6931688693843294
+  ],
+  "focus_shift_dioptres": {
+   "centre": {
+    "full": 0.0,
+    "radial": -0.012294302084821851,
+    "tangential": 0.012670470426394687
+   },
+   "mid": {
+    "full": 0.17382816351774544,
+    "radial": 0.2796185874419592,
+    "tangential": 0.07195194316721754
+   },
+   "edge": {
+    "full": -0.1130487076800275,
+    "radial": -0.05793471120817095,
+    "tangential": -0.1690012413459261
+   }
+  },
+  "tangential_minus_radial_dioptres": {
+   "centre": 0.024964772511216538,
+   "mid": -0.20766664427474169,
+   "edge": -0.11106653013775514
+  },
+  "max_abs_focus_shift_dioptres": 0.29191288952678107,
+  "max_abs_focus_shift_as_radius_px": 0.577128415955011,
+  "scale_term_kf": -0.0132995964703606,
+  "radius_ratio_to_centre_at_L0": {
+   "centre": 1.0,
+   "mid": 1.0386435128862406,
+   "edge": 0.9773153378879584
+  },
+  "profile_rms_percent_by_field_model": {
+   "none": {
+    "centre": 0.23385156876270666,
+    "mid": 0.5591463005709878,
+    "edge": 0.5280811753661704
+   },
+   "scale": {
+    "centre": 0.23396528316447335,
+    "mid": 0.576962850312836,
+    "edge": 0.5125128341402274
+   },
+   "focus_shift": {
+    "centre": 0.23385156876270666,
+    "mid": 0.37076236427793363,
+    "edge": 0.4560318364298709
+   }
+  }
+ }
+}

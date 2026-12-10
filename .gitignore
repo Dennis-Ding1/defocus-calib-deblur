@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Raw captures and their decoded cache (17 GB + 3 GB): see README, "Data"
+data/raw/
+data/cache/
+
+# Local material that is not part of the code release
+archive/
+external/
+logs/
+paper/
+poster/
+proposal/
+scripts/poster_figures.py
+docs/*
+!docs/report.pdf
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*

@@ -1,0 +1,159 @@
+{
+ "n_bootstrap": 10000,
+ "e1": {
+  "A_radius_fit": 1.9684346712011116,
+  "A_ci95": [
+   1.873919998195038,
+   2.13557262849254
+  ],
+  "A_rel_halfwidth_percent": 6.646210669969686,
+  "nominal_A": 1.9687499999999998,
+  "n_resamples": 1997
+ },
+ "e4": {
+  "real": {
+   "n_test_captures": 84,
+   "admm": {
+    "softdisk_psnr": 18.856172592029274,
+    "softdisk_minus_measured": {
+     "mean_db": 0.15444540703194937,
+     "ci95_captures": [
+      -0.003501224461388057,
+      0.34763880789475127
+     ],
+     "ci95_groups": [
+      0.05358485148167044,
+      0.2558954389469517
+     ],
+     "n_groups": 6,
+     "softdisk_better_fraction": 0.35714285714285715
+    },
+    "softdisk_minus_gaussian": {
+     "mean_db": 0.8342607161071349,
+     "ci95_captures": [
+      0.6331506378381302,
+      1.044693267846393
+     ],
+     "ci95_groups": [
+      0.6567572583159331,
+      0.9955952878576855
+     ],
+     "n_groups": 6,
+     "softdisk_better_fraction": 0.8333333333333334
+    },
+    "softdisk_minus_reuse": {
+     "mean_db": 1.3968885179671626,
+     "ci95_captures": [
+      1.1014596264326206,
+      1.7120523514923647
+     ],
+     "ci95_groups": [
+      0.9256229756313197,
+      2.0251384585919214
+     ],
+     "n_groups": 6,
+     "softdisk_better_fraction": 0.9166666666666666
+    }
+   },
+   "wiener": {
+    "softdisk_psnr": 18.38508201275475,
+    "softdisk_minus_measured": {
+     "mean_db": -0.2710284780382193,
+     "ci95_captures": [
+      -0.45128495821176506,
+      -0.06963263393794837
+     ],
+     "ci95_groups": [
+      -0.3244878780196452,
+      -0.20966799083762422
+     ],
+     "n_groups": 6,
+     "softdisk_better_fraction": 0.27380952380952384
+    },
+    "softdisk_minus_gaussian": {
+     "mean_db": 0.3878811063155939,
+     "ci95_captures": [
+      0.2112131840420128,
+      0.5572944765543216
+     ],
+     "ci95_groups": [
+      0.2846237764741727,
+      0.505826227662955
+     ],
+     "n_groups": 6,
+     "softdisk_better_fraction": 0.7142857142857143
+    },
+    "softdisk_minus_reuse": {
+     "mean_db": 0.4635377574188248,
+     "ci95_captures": [
+      0.27784531738778234,
+      0.6696908863479708
+     ],
+     "ci95_groups": [
+      0.03718192092444789,
+      0.8899920346759503
+     ],
+     "n_groups": 6,
+     "softdisk_better_fraction": 0.7619047619047619
+    }
+   }
+  },
+  "synthetic": {
+   "n_test_settings": 24,
+   "admm": {
+    "softdisk_psnr": 26.588445654433894,
+    "softdisk_minus_measured": {
+     "mean_db": -0.5742285408472267,
+     "ci95_settings": [
+      -0.7875324485600383,
+      -0.345844785526984
+     ],
+     "softdisk_better_fraction": 0.25
+    },
+    "softdisk_minus_gaussian": {
+     "mean_db": 1.3962022097582327,
+     "ci95_settings": [
+      1.0253904948216936,
+      1.7405512623616364
+     ],
+     "softdisk_better_fraction": 0.9166666666666666
+    },
+    "softdisk_minus_reuse": {
+     "mean_db": 1.5037321981483387,
+     "ci95_settings": [
+      1.101750558767829,
+      1.9622437185207207
+     ],
+     "softdisk_better_fraction": 0.9583333333333334
+    }
+   },
+   "wiener": {
+    "softdisk_psnr": 25.74012966453034,
+    "softdisk_minus_measured": {
+     "mean_db": -0.49234450800645746,
+     "ci95_settings": [
+      -0.9654974139748118,
+      -0.022826033584617756
+     ],
+     "softdisk_better_fraction": 0.041666666666666664
+    },
+    "softdisk_minus_gaussian": {
+     "mean_db": 0.6400961694080003,
+     "ci95_settings": [
+      0.10473453024969283,
+      1.1101701583248273
+     ],
+     "softdisk_better_fraction": 0.7916666666666666
+    },
+    "softdisk_minus_reuse": {
+     "mean_db": 0.6199434361778925,
+     "ci95_settings": [
+      0.03781307537263304,
+      1.1206696341649394
+     ],
+     "softdisk_better_fraction": 0.8333333333333334
+    }
+   }
+  }
+ }
+}

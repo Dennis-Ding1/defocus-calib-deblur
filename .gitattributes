@@ -1,0 +1,6 @@
+# Store text files with LF line endings; never touch binary results.
+* text=auto
+*.npz binary
+*.npy binary
+*.png binary
+*.pdf binary

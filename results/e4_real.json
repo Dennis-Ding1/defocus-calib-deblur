@@ -1,0 +1,124 @@
+{
+ "patterns": [
+  "train-20",
+  "train-50"
+ ],
+ "validation_distance": "t6",
+ "test_distances": [
+  "t5",
+  "t7",
+  "t9"
+ ],
+ "models": {
+  "gaussian": {
+   "kind": "gaussian",
+   "A": 1.1262519792114585,
+   "a": 11.646419019164052,
+   "b": -14.197967359510322,
+   "s0": 1.330310212081948e-10,
+   "c": 0.0,
+   "kf": 0.0,
+   "kt": 1.023428965438629,
+   "f_mm": 4.2
+  },
+  "softdisk": {
+   "kind": "softdisk",
+   "A": 1.9310427979533888,
+   "a": 11.807385965947585,
+   "b": -14.534494902013174,
+   "s0": 1.7050109612473836e-08,
+   "c": 0.15637044148280357,
+   "kf": 0.0,
+   "kt": 1.023428965438629,
+   "f_mm": 4.2
+  }
+ },
+ "registration": {
+  "dot_fit_rms_px_median": 0.2156958755742216,
+  "reblur_rms_median": 0.02565261932080106
+ },
+ "none": {
+  "psnr": 16.696914645205037,
+  "ssim": 0.45117441742176195,
+  "psnr_defocused": 14.840772431613912,
+  "ssim_defocused": 0.37033824236969504,
+  "psnr_defocused_train-20": 16.654142360815882,
+  "psnr_defocused_train-50": 13.02740250241194
+ },
+ "wiener": {
+  "reuse": {
+   "psnr": 17.921544255335924,
+   "ssim": 0.5420194643259728,
+   "psnr_defocused": 16.50017642548944,
+   "ssim_defocused": 0.4831698463109764,
+   "hyper": 0.03,
+   "psnr_defocused_train-20": 18.40190149176098,
+   "psnr_defocused_train-50": 14.598451359217893
+  },
+  "gaussian": {
+   "psnr": 17.997200906439158,
+   "ssim": 0.539874240694756,
+   "psnr_defocused": 16.379860812442843,
+   "ssim_defocused": 0.4685180935295673,
+   "hyper": 0.03,
+   "psnr_defocused_train-20": 18.390902339779615,
+   "psnr_defocused_train-50": 14.368819285106055
+  },
+  "softdisk": {
+   "psnr": 18.38508201275475,
+   "ssim": 0.5741196490299,
+   "psnr_defocused": 17.049826410744632,
+   "ssim_defocused": 0.5157856998492235,
+   "hyper": 0.03,
+   "psnr_defocused_train-20": 18.944017065574435,
+   "psnr_defocused_train-50": 15.155635755914833
+  },
+  "measured": {
+   "psnr": 18.656110490792972,
+   "ssim": 0.593335456668978,
+   "psnr_defocused": 17.655333695601268,
+   "ssim_defocused": 0.5500669884025156,
+   "hyper": 0.01,
+   "psnr_defocused_train-20": 19.547406502063037,
+   "psnr_defocused_train-50": 15.763260889139497
+  }
+ },
+ "admm": {
+  "reuse": {
+   "psnr": 17.45928407406211,
+   "ssim": 0.5476601482636263,
+   "psnr_defocused": 16.381998478254815,
+   "ssim_defocused": 0.49498151850069333,
+   "hyper": 0.03,
+   "psnr_defocused_train-20": 19.668069568167265,
+   "psnr_defocused_train-50": 13.095927388342366
+  },
+  "gaussian": {
+   "psnr": 18.021911875922143,
+   "ssim": 0.5871848186803776,
+   "psnr_defocused": 16.64765467852303,
+   "ssim_defocused": 0.5288721814335233,
+   "hyper": 0.03,
+   "psnr_defocused_train-20": 20.09083158672533,
+   "psnr_defocused_train-50": 13.204477770320729
+  },
+  "softdisk": {
+   "psnr": 18.856172592029274,
+   "ssim": 0.636248178614619,
+   "psnr_defocused": 17.762232434497268,
+   "ssim_defocused": 0.5897684131241944,
+   "hyper": 0.01,
+   "psnr_defocused_train-20": 21.30843941482295,
+   "psnr_defocused_train-50": 14.216025454171579
+  },
+  "measured": {
+   "psnr": 18.701727184997328,
+   "ssim": 0.6378504676260252,
+   "psnr_defocused": 17.786179516696684,
+   "ssim_defocused": 0.5975127076680593,
+   "hyper": 0.01,
+   "psnr_defocused_train-20": 21.365200015254906,
+   "psnr_defocused_train-50": 14.207159018138467
+  }
+ }
+}
