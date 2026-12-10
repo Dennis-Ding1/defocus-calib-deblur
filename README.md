@@ -127,22 +127,6 @@ python scripts/run_all.py --only e1 e2 ci figures numbers
 
 (`figures` then skips Figs. 2 and 8). `E3_WORKERS` sets the number of processes for E3.
 
-## Where each result in the report comes from
-
-| Report | Computed by | Saved in | Drawn / printed by |
-|---|---|---|---|
-| Fig. 1 (method sketch) | drawn by hand (TikZ) | | |
-| Sec. 4.1-4.2, Fig. 2: data, distances | `01`-`02`, `04_calibrate_geometry.py` | `data/processed/geometry.json` | `paper_figures.py overview` |
-| Sec. 3.3: measured PSF, zone profiles | `03_fit_dots.py`, `05_zone_profiles.py` | `data/processed/zones.npz` | |
-| Table 1: model parameters | `e1_blur_vs_distance.py` (105 captures), `e4_real.py` (6 captures) | `results/model_full.json`, `results/e4_real.json` | `report_numbers.py` |
-| Sec. 5.1, Fig. 3: E1 | `e1_blur_vs_distance.py`, `stats_ci.py` (interval of A) | `results/e1.json`, `results/ci.json` | `paper_figures.py e1` |
-| Sec. 5.2, Fig. 4: E2 | `e2_blur_shape.py` | `results/e2.json` | `paper_figures.py e2` |
-| Sec. 5.3, Fig. 5, Table 2: E3 | `e3_calibration_budget.py` | `results/e3.json`, `results/e3_trials.json` | `paper_figures.py e3`, `report_numbers.py` |
-| Sec. 5.4, Figs. 6-7, Table 3: E4 | `e4_synthetic.py`, `e4_real.py`, `stats_ci.py` | `results/e4_*.json`, `results/ci.json` | `paper_figures.py e4 e4_examples` |
-| Sec. 5.5, Fig. 8a-c: E5 | `e5_depth_from_defocus.py` (calibration, breathing), `e5_all_pairs.py`, `check_focus_drift.py` | `results/e5_dfd.json`, `results/e5_all_pairs.npz`, `results/focus_drift.json` | `paper_figures.py e5`, `report_numbers.py` |
-| Sec. 5.6, Fig. 8d: E6 | `e6_blind_distance.py` | `results/e6_blind_distance.json` | `paper_figures.py e5` |
-| Constant-A comparison (Sec. 5.1), calibration run time (Sec. 2) | `report_numbers.py` | | `report_numbers.py` |
-
 ## Code overview
 
 | Module | Purpose |
@@ -161,8 +145,6 @@ python scripts/run_all.py --only e1 e2 ci figures numbers
 | `deconv.py` | Wiener filtering and TV-regularised ADMM in PyTorch (GPU if available); PSNR |
 | `align.py` | Registration of captures at different lens positions (focus breathing) |
 | `plotstyle.py` | Shared figure style |
-
-Each script starts with a docstring that states what it computes, how, and what it writes.
 
 ## Results
 
