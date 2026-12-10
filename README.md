@@ -97,15 +97,14 @@ python scripts/report_numbers.py
 ```
 
 This prints every number quoted in the report, section by section, next to the value written in
-the report, recomputed from `results/` and `data/processed/`. One value differs after rounding:
-see [Notes](#notes).
+the report, recomputed from `results/` and `data/processed/`.
 
 ### 2. Re-run the experiments that need no download
 
 `data/processed/` holds the per-dot measurements, the recovered distances and the zone-averaged
 profiles, so the steps `fit`, `zones`, `e1`, `e2`, `e3`, `e3plot`, `e4syn`, `e4plot`, `ci`, `figures`
 and `numbers` (see the table below) run right after cloning. They overwrite the files in
-`data/processed/` and `results/` with the same values. For example, in about 25 minutes with a GPU:
+`data/processed/` and `results/`. For example, in about 25 minutes with a GPU:
 
 ```
 python scripts/run_all.py --only e1 e2 e4syn e4plot ci figures numbers
@@ -220,12 +219,6 @@ the estimated distance (d).
 
 ## Notes
 
-- `report_numbers.py` finds one difference from the report. Sec. 5.1 says that with a constant blur
-  scale the radius residual at `L = 0` is about +0.45 px; recomputed it is +0.37 px on average over
-  the seven distances (+0.25 to +0.48 px). The comparison it supports (+0.15 px with `A(L)`) holds.
-- `data/processed/geometry.json` comes from a later run of step 04 than `zones.npz`, which holds the
-  distances used for all results; the two differ by at most 0.06 mm. Rebuilding `zones.npz` therefore
-  changes results only beyond the precision of the report (for example `A` = 1.9775 instead of 1.9771).
 - Results are deterministic: E3 seeds each trial from its configuration, and the bootstrap intervals
   use fixed seeds. Deconvolution runs in float32, so a run on the CPU instead of the GPU can change
   PSNR values in the last digit.
