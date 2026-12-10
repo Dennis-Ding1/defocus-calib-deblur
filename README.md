@@ -88,40 +88,15 @@ two calibration distances.
 
 ## Running
 
-All commands run from the repository root.
-
-### 1. Check every number in the report (about 1 minute, no download)
-
-```
-python scripts/report_numbers.py
-```
-
-This prints every number quoted in the report, section by section, next to the value written in
-the report, recomputed from `results/` and `data/processed/`.
-
-### 2. Re-run the experiments that need no download
-
-`data/processed/` holds the per-dot measurements, the recovered distances and the zone-averaged
-profiles, so the steps `fit`, `zones`, `e1`, `e2`, `e3`, `e3plot`, `e4syn`, `e4plot`, `ci`, `figures`
-and `numbers` (see the table below) run right after cloning. They overwrite the files in
-`data/processed/` and `results/`. For example, in about 25 minutes with a GPU:
-
-```
-python scripts/run_all.py --only e1 e2 e4syn e4plot ci figures numbers
-```
-
-E3 takes about 90 minutes with 12 processes (set `E3_WORKERS` to change the number), and `fit`
-about 35 minutes. Without the cached captures, `figures` skips Figs. 2 and 8, which
-read them.
-
-### 3. Full reproduction from the raw captures
+All commands run from the repository root. To run the whole pipeline:
 
 ```
 python scripts/run_all.py
 ```
 
-downloads 17 GB, builds a 3 GB cache and runs every step below (`--from <step>` resumes at a step).
-Approximate times on an 8-core laptop with an RTX 4060 GPU:
+This downloads the raw captures (17 GB), builds a 3 GB cache and runs the steps below in order.
+`--from <step>` resumes at a step and `--only <step> ...` runs only the named steps; each script
+can also be run on its own. Approximate times on an 8-core laptop with an RTX 4060 GPU:
 
 | Step | Script | Time | Output |
 |---|---|---|---|
@@ -140,7 +115,17 @@ Approximate times on an 8-core laptop with an RTX 4060 GPU:
 | e5, e5pairs | `e5_depth_from_defocus.py`, `e5_all_pairs.py` | ~5 min, ~25 min | `results/e5_dfd.json`, `e5_all_pairs.npz` |
 | e6 | `e6_blind_distance.py` | ~5 min | `results/e6_blind_distance.json` |
 | overview, figures | `fig_overview.py`, `paper_figures.py` | ~1 min | `results/figures/` |
-| numbers | `report_numbers.py` | ~1 min | printed |
+| numbers | `report_numbers.py`: the numbers quoted in the report | ~1 min | printed |
+
+The steps `fit`, `zones`, `e1`, `e2`, `e3`, `e3plot`, `e4syn`, `e4plot`, `ci`, `figures` and
+`numbers` read only `data/processed/` and `results/`, which are included, so they also run
+without the raw captures, for example
+
+```
+python scripts/run_all.py --only e1 e2 ci figures numbers
+```
+
+(`figures` then skips Figs. 2 and 8). `E3_WORKERS` sets the number of processes for E3.
 
 ## Where each result in the report comes from
 
