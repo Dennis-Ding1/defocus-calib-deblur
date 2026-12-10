@@ -16,6 +16,7 @@ proposal/
 scripts/poster_figures.py
 docs/*
 !docs/report.pdf
+!docs/poster.pdf
 
 # Editors and OS
 .vscode/

@@ -1,8 +1,8 @@
 # Physically Grounded Defocus Calibration: Smartphone Deblurring and Depth Estimation
 
 Course project for CSC2529 (Computational Imaging), University of Toronto.
-The report is [`docs/report.pdf`](docs/report.pdf); this repository holds the code and the
-saved results behind every figure, table and number in it.
+The report is [`docs/report.pdf`](docs/report.pdf) and the poster [`docs/poster.pdf`](docs/poster.pdf);
+this repository holds the code and the saved results behind every figure, table and number in it.
 
 Deblurring a defocused phone photo, or estimating depth from defocus, needs the point spread
 function (PSF) at every object distance `z` and focus setting `L`. Using the public raw iPhone 12 Pro
@@ -42,6 +42,7 @@ results/            experiment outputs (JSON, NPZ) used by the report
 results/figures/    quick-look figure of each experiment
 results/figures/report/  Figures 2-8 of the report (PDF as printed, PNG for this page)
 docs/report.pdf     the final report
+docs/poster.pdf     the poster
 ```
 
 ## Installation
