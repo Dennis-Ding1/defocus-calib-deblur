@@ -95,28 +95,10 @@ All commands run from the repository root. To run the whole pipeline:
 python scripts/run_all.py
 ```
 
-This downloads the raw captures (17 GB), builds a 3 GB cache and runs the steps below in order.
+This downloads the raw captures (17 GB), builds a 3 GB cache and runs every step in order, which
+takes several hours; the steps and their scripts are listed at the top of `scripts/run_all.py`.
 `--from <step>` resumes at a step and `--only <step> ...` runs only the named steps; each script
-can also be run on its own. Approximate times on an 8-core laptop with an RTX 4060 GPU:
-
-| Step | Script | Time | Output |
-|---|---|---|---|
-| download | `download_data.py` | network bound | `data/raw/` |
-| cache | `01_build_cache.py`: average bursts, half-res green | ~10 min | `data/cache/` |
-| dots | `02_extract_dots.py`: find dots, radial edge profiles | ~15 min | `data/processed/dots_*.npz` |
-| fit | `03_fit_dots.py`: Gaussian and soft-disk fit per dot | ~35 min | `data/processed/fits_*.npz` |
-| geometry | `04_calibrate_geometry.py`: distances, focus map | ~2 min | `data/processed/geometry.json` |
-| zones | `05_zone_profiles.py`: zone-averaged profiles, measured PSFs | ~3 min | `data/processed/zones.npz` |
-| e1 | `e1_blur_vs_distance.py` | ~1 min | `results/e1.json`, `model_full.json` |
-| e2 | `e2_blur_shape.py` | ~2 min | `results/e2.json` |
-| e3 | `e3_calibration_budget.py`, `e3_plot.py` | ~90 min | `results/e3.json`, `e3_trials.json` |
-| e4syn, e4real | `e4_synthetic.py`, `e4_real.py`, `e4_plot.py` | ~15 min, 20-60 min | `results/e4_*.json` |
-| ci | `stats_ci.py`: bootstrap intervals | seconds | `results/ci.json` |
-| drift | `check_focus_drift.py` | ~2 min | `results/focus_drift.json` |
-| e5, e5pairs | `e5_depth_from_defocus.py`, `e5_all_pairs.py` | ~5 min, ~25 min | `results/e5_dfd.json`, `e5_all_pairs.npz` |
-| e6 | `e6_blind_distance.py` | ~5 min | `results/e6_blind_distance.json` |
-| overview, figures | `fig_overview.py`, `paper_figures.py` | ~1 min | `results/figures/` |
-| numbers | `report_numbers.py`: the numbers quoted in the report | ~1 min | printed |
+can also be run on its own.
 
 The steps `fit`, `zones`, `e1`, `e2`, `e3`, `e3plot`, `e4syn`, `e4plot`, `ci`, `figures` and
 `numbers` read only `data/processed/` and `results/`, which are included, so they also run
